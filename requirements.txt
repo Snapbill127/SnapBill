@@ -1,0 +1,3 @@
+nicegui
+psycopg2-binary
+pillow
